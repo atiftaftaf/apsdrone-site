@@ -48,4 +48,25 @@
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
+  <url>
+    <loc>https://apsdrone.com/dallas-fpv-pilot-for-video-production/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://apsdrone.com/assets/media/fpv-fitness-studio-dfw-poster.jpg</video:thumbnail_loc>
+      <video:title>Indoor FPV Fly-Through of a DFW Fitness Studio</video:title>
+      <video:description>One FPV flight from the storefront through the front door, around a fitness studio in Dallas-Fort Worth and back outside.</video:description>
+      <video:content_loc>https://apsdrone.com/assets/media/fpv-fitness-studio-dfw.mp4</video:content_loc>
+      <video:duration>37</video:duration>
+      <video:publication_date>2027-01-01T15:30:00-06:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://apsdrone.com/assets/media/fpv-training-center-dfw-poster.jpg</video:thumbnail_loc>
+      <video:title>Indoor FPV Fly-Through of a DFW Training Center</video:title>
+      <video:description>One FPV flight from the parking lot through the front door, around the gym floor and back to the front desk of a training center in Dallas-Fort Worth.</video:description>
+      <video:content_loc>https://apsdrone.com/assets/media/fpv-training-center-dfw.mp4</video:content_loc>
+      <video:duration>33</video:duration>
+      <video:publication_date>2027-01-01T15:30:00-06:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
 </urlset>

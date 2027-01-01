@@ -38,6 +38,7 @@ APS Drone is an FAA Part 107-certified commercial drone service serving the Dall
 - Roof and exterior drone documentation: https://apsdrone.com/dfw-drone-roof-inspection/
 - Thermal drone documentation: https://apsdrone.com/dfw-thermal-drone-inspection/
 - FPV business tours: https://apsdrone.com/dfw-fpv-drone-tours/
+- Drone and indoor FPV pilot for video production companies shooting in Dallas-Fort Worth (raw footage, flat quote): https://apsdrone.com/dallas-fpv-pilot-for-video-production/
 - Dallas drone photography pricing: https://apsdrone.com/drone-photography-pricing-dallas/
 - Dallas drone videographer and aerial video: https://apsdrone.com/dallas-drone-videography/
 - DFW commercial drone project planning checklist: https://apsdrone.com/dfw-commercial-drone-project-checklist/
@@ -55,6 +56,7 @@ APS Drone is an FAA Part 107-certified commercial drone service serving the Dall
 - Residential property drone video: https://apsdrone.com/dfw-residential-drone-video/
 - Commercial property drone video: https://apsdrone.com/dfw-commercial-drone-video/
 - FPV business-tour video: https://apsdrone.com/dfw-fpv-business-tour-video/
+- Two horizontal indoor FPV fly-through samples: https://apsdrone.com/dallas-fpv-pilot-for-video-production/
 - Real-estate vertical drone reel: https://apsdrone.com/dfw-real-estate-vertical-drone-reel/
 
 Each video page includes a crawlable player, stable thumbnail and VideoObject structured data. The canonical video inventory is also published at https://apsdrone.com/video-sitemap.xml.
@@ -67,6 +69,7 @@ Each video page includes a crawlable player, stable thumbnail and VideoObject st
 - Construction teams and project managers
 - Roofing, restoration, solar and inspection professionals
 - Venues, hospitality and marketing teams
+- Video production companies that need a local drone or FPV pilot in Dallas-Fort Worth
 
 ## Social profiles
 
